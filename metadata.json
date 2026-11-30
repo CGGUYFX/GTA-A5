@@ -1,0 +1,8 @@
+{
+  "name": "Remix GTA A5",
+  "description": "Sunlit 3D open-world action and driving game inspired by GTA 5, optimized any device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
